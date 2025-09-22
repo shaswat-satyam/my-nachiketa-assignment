@@ -5,13 +5,15 @@ import App from "./App";
 import reportWebVitals from "./reportWebVitals";
 import { BrowserRouter, Routes, Route } from "react-router";
 
+import Profile from "./Components/Profile";
+
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Profile />} />
-        <Route path="/profile" element={<App />} />
+        <Route path="/profile" element={<Profile />} />
         <Route path="/leaderboards" element={<App />} />
         <Route path="/tournaments" element={<App />} />
       </Routes>
