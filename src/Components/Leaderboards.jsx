@@ -33,28 +33,17 @@ export default function Leaderboards() {
     <div>
       <h1>Leaderboards Page</h1>
       <p>This is the leaderboards page.</p>
-      {JSON.stringify(rapid)}
-      <div>
-        <h2>Blitz</h2>
-        <ul>
-          {blitz.map((player) => (
-            <li key={player.id}>{player.name}</li>
-          ))}
-        </ul>
-      </div>
-      <div>
-        <h2>Bullet</h2>
-        <ul>
-          {bullet.map((player) => (
-            <li key={player.id}>{player.name}</li>
-          ))}
-        </ul>
-      </div>
+      {JSON.stringify(rapid["users"])}
       <div>
         <h2>Rapid</h2>
         <ul>
-          {rapid.map((player) => (
-            <li key={player.id}>{player.name}</li>
+          {rapid.users.map((player) => (
+            <div>
+              <p>Name: {player.username}</p>
+              <p>Id: {player.id}</p>
+              <p>Title: {player.title}</p>
+              <p> Rating: {player.perfs.rating}</p>
+            </div>
           ))}
         </ul>
       </div>
